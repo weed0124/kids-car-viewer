@@ -280,6 +280,11 @@ viewer.addEventListener('progress', (e) => {
 });
 
 if ('serviceWorker' in navigator) {
+  // 새 버전(sw.js의 CACHE가 바뀐 배포)이 설치되어 넘어오면 한 번만 자동 새로고침 → 두 번 열 필요 없음
+  const hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (hadController && !window.__reloadedForUpdate) { window.__reloadedForUpdate = true; location.reload(); }
+  });
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }
 
