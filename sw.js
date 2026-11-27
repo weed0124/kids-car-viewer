@@ -1,4 +1,4 @@
-const CACHE = 'car-viewer-v15';
+const CACHE = 'car-viewer-v16';
 const SHELL = [
   '.',
   'index.html',
