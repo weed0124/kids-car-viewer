@@ -1,4 +1,4 @@
-const CACHE = 'car-viewer-v17';
+const CACHE = 'car-viewer-v18';
 const SHELL = [
   '.',
   'index.html',
@@ -20,9 +20,12 @@ const SOUND_EXTS = ['webm', 'm4a', 'mp3'];
 self.addEventListener('install', (e) => {
   e.waitUntil(
     caches.open(CACHE).then(async (c) => {
-      await c.addAll(SHELL);
+      // cache: 'reload' = 브라우저 HTTP 캐시(GitHub Pages는 10분)를 건너뛰고 서버에서 새로 받음.
+      // 안 그러면 업데이트 직후 예전 models.json 등이 새 캐시에 그대로 들어가 새 차가 안 보임.
+      const fresh = (u) => new Request(u, { cache: 'reload' });
+      await c.addAll(SHELL.map(fresh));
       for (const id of SOUND_IDS) for (const ext of SOUND_EXTS) {
-        await c.add(`sounds/${id}-intro.${ext}`).catch(() => {});
+        await c.add(fresh(`sounds/${id}-intro.${ext}`)).catch(() => {});
       }
     })
   );
