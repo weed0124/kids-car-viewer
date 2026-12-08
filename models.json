@@ -71,16 +71,16 @@
       "group": "spare"
     },
     {
-      "id": "g4x4",
-      "name": "벤츠 G500 4x4² (괴물 G바겐)",
-      "emoji": "🟢",
-      "file": "models/g4x4.glb",
+      "id": "gclass15",
+      "name": "벤츠 G63 (2015)",
+      "emoji": "⚫",
+      "file": "models/gclass15.glb",
       "paint": [
-        "CarPaint"
+        "M_Carpaint"
       ],
-      "note": "2015 Mercedes-Benz G500 4x4² Concept by Ddiaz Design (Sketchfab, CC BY-NC-SA)",
+      "note": "2015 Mercedes-Benz G-Class G 63 AMG by Ddiaz Design (Sketchfab, CC BY-NC-SA)",
       "lines": {
-        "intro": "벤츠 G500 4x4 스퀘어드! 바퀴가 엄청나게 커서 G바겐 중에서도 키가 제일 커요. 형광 노란색이 멀리서도 눈에 확 띄죠? 뒤에 보조바퀴도 달려 있어요."
+        "intro": "벤츠 G63, 2015년에 나온 까만 G바겐이에요! 동그란 헤드라이트가 꼭 눈처럼 생겼죠? 뒷문에 커다란 보조바퀴가 달려 있어요."
       },
       "group": "spare"
     },
@@ -95,20 +95,6 @@
       "note": "2024 GMC Hummer EV SUV by Ddiaz Design (Sketchfab, CC BY-NC-SA)",
       "lines": {
         "intro": "GMC 허머 EV! 기름 대신 전기로 달리는 커다란 허머예요. 바퀴 네 개가 다 꺾여서 게처럼 옆으로도 갈 수 있어요. 뒤에 보조바퀴가 붙어 있어요!"
-      },
-      "group": "spare"
-    },
-    {
-      "id": "defenderpickup",
-      "name": "디펜더 110 픽업",
-      "emoji": "🧰",
-      "file": "models/defenderpickup.glb",
-      "paint": [
-        "defenderM_CarPaint_Max1"
-      ],
-      "note": "Land Rover Defender 110 Double Cab Pick Up by Ddiaz Design (Sketchfab, CC BY)",
-      "lines": {
-        "intro": "랜드로버 디펜더 픽업! 농장에서도, 산에서도 씩씩하게 일하는 차예요. 뒤에 넓은 짐칸이 있어요."
       },
       "group": "spare"
     },
@@ -128,8 +114,23 @@
       "group": "spare"
     },
     {
+      "id": "defender110",
+      "name": "디펜더 110 (2021)",
+      "emoji": "🗺️",
+      "file": "models/defender110.glb",
+      "paint": [
+        "2021_Land_Rover_Defender_110_Land_Rover_Defender_110_2020body_2",
+        "2021_Land_Rover_Defender_110_Land_Rover_Defender_110_2020body_1"
+      ],
+      "note": "2021 Land Rover Defender 110 by David_Holiday (Sketchfab, CC BY)",
+      "lines": {
+        "intro": "새로 나온 랜드로버 디펜더 110! 옆으로 열리는 뒷문에 보조바퀴가 붙어 있어요. 깊은 물도 첨벙첨벙 건널 수 있어요."
+      },
+      "group": "spare"
+    },
+    {
       "id": "bronco",
-      "name": "포드 브롱코",
+      "name": "포드 브롱코 (2문)",
       "emoji": "🐎",
       "file": "models/bronco.glb",
       "paint": [
@@ -138,6 +139,20 @@
       "note": "2021 Ford Bronco 2-door by Ddiaz Design (Sketchfab, CC BY-NC-SA)",
       "lines": {
         "intro": "포드 브롱코! 브롱코는 야생마라는 뜻이에요. 지붕을 떼어내면 하늘이 보여요. 커다란 바퀴로 모래밭도 달려요!"
+      },
+      "group": "spare"
+    },
+    {
+      "id": "bronco4d",
+      "name": "포드 브롱코 (4문)",
+      "emoji": "🐴",
+      "file": "models/bronco4d.glb",
+      "paint": [
+        "Carbonized_Grey"
+      ],
+      "note": "2021 Ford Bronco Wildtrak by David_Holiday (Sketchfab, CC BY)",
+      "lines": {
+        "intro": "포드 브롱코 와일드트랙, 문이 네 개인 브롱코예요! 울퉁불퉁 커다란 바퀴로 모래밭도 신나게 달려요. 뒤에 달린 보조바퀴도 찾아보세요!"
       },
       "group": "spare"
     },
@@ -170,6 +185,20 @@
       "group": "spare"
     },
     {
+      "id": "patrol87",
+      "name": "닛산 패트롤 (1987)",
+      "emoji": "🏜️",
+      "file": "models/patrol87.glb",
+      "paint": [
+        "carpaint"
+      ],
+      "note": "1987 Nissan Patrol 5-Door by OUTPISTON (Sketchfab, CC BY-NC-SA)",
+      "lines": {
+        "intro": "옛날 닛산 패트롤! 1987년에 나온 네모난 차예요. 빨간색과 하얀색이 멋지고, 뒷문에 패트롤이라고 쓰인 보조바퀴가 달려 있어요."
+      },
+      "group": "spare"
+    },
+    {
       "id": "gladiator",
       "name": "지프 글래디에이터",
       "emoji": "🛻",
@@ -180,6 +209,34 @@
       "note": "2020 Jeep Gladiator by Ddiaz Design (Sketchfab, CC BY-NC-SA), 보조바퀴는 짐칸 아래",
       "lines": {
         "intro": "지프 글래디에이터! 랭글러에 짐칸이 달린 픽업트럭이에요. 자전거도, 캠핑 짐도 뒤에 실을 수 있어요!"
+      },
+      "group": "truck"
+    },
+    {
+      "id": "defenderpickup",
+      "name": "디펜더 110 픽업",
+      "emoji": "🧰",
+      "file": "models/defenderpickup.glb",
+      "paint": [
+        "defenderM_CarPaint_Max1"
+      ],
+      "note": "Land Rover Defender 110 Double Cab Pick Up by Ddiaz Design (Sketchfab, CC BY)",
+      "lines": {
+        "intro": "랜드로버 디펜더 픽업! 농장에서도, 산에서도 씩씩하게 일하는 차예요. 뒤에 넓은 짐칸이 있어요."
+      },
+      "group": "truck"
+    },
+    {
+      "id": "g4x4",
+      "name": "벤츠 G500 4x4² (괴물 G바겐)",
+      "emoji": "🟢",
+      "file": "models/g4x4.glb",
+      "paint": [
+        "CarPaint"
+      ],
+      "note": "2015 Mercedes-Benz G500 4x4² Concept by Ddiaz Design (Sketchfab, CC BY-NC-SA)",
+      "lines": {
+        "intro": "벤츠 G500 4x4 스퀘어드! 바퀴가 엄청나게 커서 G바겐 중에서도 키가 제일 커요. 형광 노란색이 멀리서도 눈에 확 띄죠?"
       },
       "group": "truck"
     },
@@ -237,6 +294,48 @@
       "note": "2024 Ford F-150 Raptor R by Ddiaz Design (Sketchfab, CC BY-NC-SA)",
       "lines": {
         "intro": "포드 F-150 랩터! 랩터는 무서운 공룡 이름이에요. 사막을 점프하면서 달려도 끄떡없는 커다란 픽업트럭이에요."
+      },
+      "group": "truck"
+    },
+    {
+      "id": "silverado",
+      "name": "쉐보레 실버라도 트레일 보스",
+      "emoji": "🟥",
+      "file": "models/silverado.glb",
+      "paint": [
+        "Carpaint"
+      ],
+      "note": "2019 Chevrolet Silverado Trail Boss Z71 by Ddiaz Design (Sketchfab, CC BY)",
+      "lines": {
+        "intro": "쉐보레 실버라도 트레일 보스! 미국에서 아주 인기 많은 커다란 픽업트럭이에요. 빨간 차체에 까만 그릴이 멋지고, 뒤 짐칸에 짐을 잔뜩 실을 수 있어요."
+      },
+      "group": "truck"
+    },
+    {
+      "id": "coloradozr2",
+      "name": "쉐보레 콜로라도 ZR2",
+      "emoji": "🤍",
+      "file": "models/coloradozr2.glb",
+      "paint": [
+        "ColoradoM_CarPaint_Max1"
+      ],
+      "note": "2017 Chevrolet Colorado ZR2 by Ddiaz Design (Sketchfab, CC BY-NC-SA)",
+      "lines": {
+        "intro": "쉐보레 콜로라도 ZR2! 하얀 몸에 까만 보닛이 멋진 픽업트럭이에요. 울퉁불퉁한 산길도 통통 튀면서 신나게 달려요."
+      },
+      "group": "truck"
+    },
+    {
+      "id": "coloradoz71",
+      "name": "쉐보레 콜로라도 Z71 오프로드",
+      "emoji": "🔦",
+      "file": "models/coloradoz71.glb",
+      "paint": [
+        "CarPaint"
+      ],
+      "note": "2017 Equipped Chevrolet Colorado Z71 Off Road by Ddiaz Design (Sketchfab, CC BY-NC-SA)",
+      "lines": {
+        "intro": "쉐보레 콜로라도 Z71 오프로드! 지붕 위에 동그란 불빛이 여러 개 달려 있어요. 깜깜한 밤에도 길을 환하게 비추면서 달려요."
       },
       "group": "truck"
     }

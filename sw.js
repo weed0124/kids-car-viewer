@@ -1,4 +1,4 @@
-const CACHE = 'car-viewer-v16';
+const CACHE = 'car-viewer-v17';
 const SHELL = [
   '.',
   'index.html',
@@ -14,7 +14,7 @@ const SHELL = [
 ];
 
 // 녹음한 목소리 파일은 있는 것만 미리 받아 둔다 (없는 파일 때문에 설치가 실패하면 안 되므로 하나씩 try)
-const SOUND_IDS = ['wrangler4d', 'wrangler23', 'wrangler', 'gladiator', 'gclass25', 'gclass', 'defenderpickup', 'defender', 'bronco', 'hummerh3', 'supersafari', 'g4x4', 'hummerev', 'zetros', 'lc250', 'ramtrx', 'raptor'];
+const SOUND_IDS = ['wrangler4d', 'wrangler23', 'wrangler', 'gclass25', 'gclass', 'gclass15', 'hummerev', 'defender', 'defender110', 'bronco', 'bronco4d', 'hummerh3', 'supersafari', 'patrol87', 'gladiator', 'defenderpickup', 'g4x4', 'zetros', 'lc250', 'ramtrx', 'raptor', 'silverado', 'coloradozr2', 'coloradoz71'];
 const SOUND_EXTS = ['webm', 'm4a', 'mp3'];
 
 self.addEventListener('install', (e) => {

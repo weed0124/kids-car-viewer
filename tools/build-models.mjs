@@ -41,6 +41,10 @@ const CFG = {
   patrol87:   { in: `${S}/patrol87.glb`,    paint: ['carpaint'], target: 250000, error: 0.01 },
   supersafari:{ in: `${S}/supersafari.glb`, paint: [/paint/i], target: 250000, error: 0.01 },
   // new cars
+  gclass15:   { in: `${S}/gclass15/scene.gltf`, paint: ['M_Carpaint'] },
+  silverado:  { in: `${S}/silverado.glb`,   paint: ['Carpaint'], target: 250000, error: 0.02, renormal: true },
+  coloradozr2:{ in: `${S}/coloradozr2.glb`, paint: ['ColoradoM_CarPaint_Max1'] },
+  coloradoz71:{ in: `${S}/coloradoz71.glb`, paint: ['CarPaint'] },
   fj40:       { in: `${S}/fj40.glb`,        paint: ['FJ_BODYPAINT2'] },
   hummer:     { in: `${S}/hummer.glb`,      paint: ['mat_body'] },
   defender110:{ in: `${S}/defender110.glb`, paint: [/body_1$/, /body_2$/], target: 220000, error: 0.01, renormal: 'keep' },
